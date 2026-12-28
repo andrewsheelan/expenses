@@ -113,7 +113,7 @@ GEM
       responders
       warden (~> 1.2.3)
     diff-lcs (1.6.2)
-    domain_name (0.7.20261117)
+    domain_name (0.7.20261223)
     dotenv (3.2.0)
     drb (2.3.2)
     ed25519 (1.4.0)
@@ -133,7 +133,7 @@ GEM
       raabro (~> 1.4)
     globalid (1.4.0)
       activesupport (>= 6.1)
-    http (6.0.6)
+    http (6.0.7)
       http-cookie (~> 1.0)
       llhttp (~> 0.6.1)
     http-cookie (1.1.6)
